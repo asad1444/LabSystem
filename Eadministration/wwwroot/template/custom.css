@@ -1,0 +1,246 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 34px;
+    border-radius: 6px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Ensure the form appears above other elements */
+    margin-top: 50px;
+}
+
+
+h2 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+    h2::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        bottom: -10px;
+        transform: translateX(-50%);
+        height: 3px;
+        width: 28px;
+        border-radius: 12px;
+        background: #4070f4;
+    }
+
+.form {
+    margin-top: 30px;
+}
+
+.input-box {
+    margin: 18px 0;
+}
+
+    .input-box input {
+        width: 100%;
+        height: 35px;
+        padding: 0 15px;
+        font-size: 14px;
+        color: #333;
+        border: 1.5px solid #C7BEBE;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+    }
+
+        .input-box input:focus, .input-box input:valid {
+            border-color: #4070f4;
+        }
+
+.button input {
+    color: #fff;
+    background: #4070f4;
+    border: none;
+    cursor: pointer;
+    height: 40px;
+    letter-spacing: 1px;
+}
+
+    .button input:hover {
+        background: #0e4bf1;
+    }
+
+.text {
+    text-align: center;
+    margin-top: 10px;
+}
+
+    .text a {
+        color: #4070f4;
+        text-decoration: none;
+    }
+
+        .text a:hover {
+            text-decoration: underline;
+        }
+
+.input-box {
+    margin: 20px 0;
+}
+
+select {
+    width: 100%; /* Ensures it takes the full width of the parent container */
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.center-container {
+    position: relative;
+    bottom: 300px;
+    left: 210px;
+}
+
+body {
+    background-color: transparent !important;
+    overflow-x: hidden;
+}
+
+.custom-navbar {
+    width: 100vw; /* Ensure full viewport width */
+    margin: 0; /* Remove margins */
+    padding: 0 15px; /* Add padding for content spacing */
+    background-color: #f8f9fa; /* Match the navbar's background color */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: Add a shadow for styling */
+}
+
+    .custom-navbar .search-form {
+        max-width: 600px; /* Set a maximum width for the search bar */
+        margin-left: auto; /* Center align the search bar */
+        margin-right: auto;
+    }
+
+.container-fluid {
+    position: relative;
+    right: 100px;
+}
+
+
+body {
+    overflow-x: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.men-image {
+    margin-left: 200px; /* Adjusted as requested */
+}
+
+.heading-top {
+    margin-right: 100%;
+    font-family: "poppins", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.mens {
+    font-weight: 600;
+    font-family: "poppins", sans-serif;
+    font-size: 24px;
+    position: relative;
+    right: 130px;
+}
+
+.mens-price {
+    font-weight: 600;
+    font-family: "poppins", sans-serif;
+    font-size: 24px;
+    position: relative;
+    right: 130px;
+}
+
+.select {
+    font-size: 14px;
+    font-family: "poppins", sans-serif;
+    padding: 4px;
+    margin-top: 8px;
+    position: relative;
+    right: 130px;
+}
+
+.number {
+    font-size: 14px;
+    font-family: "poppins", sans-serif;
+    padding: 3px;
+    width: 10%;
+    margin-top: 20px;
+    position: relative;
+    right: 130px;
+}
+
+.men-btn {
+    border: none;
+    font-family: "poppins", sans-serif;
+    font-weight: 600;
+    background-color: #088178;
+    padding: 7px;
+    color: white;
+    width: 25%;
+    font-size: 15px;
+    position: relative;
+    right: 130px;
+}
+
+.details {
+    font-size: 21px;
+    margin-top: 15px;
+    font-family: "poppins", sans-serif;
+    font-weight: 600;
+    position: relative;
+    right: 130px;
+}
+
+.men-content {
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+    width: 80%;
+    position: relative;
+    right: 130px;
+}
+
+.col-md-6 {
+    padding: 0;
+}
+
+.row {
+    padding: 0;
+}
+
+.container9 {
+    display: flex;
+    align-items: flex-start; /* Aligns content to the top */
+    padding: 0px;
+    margin: 0px;
+    position: relative;
+    bottom: 200px;
+}

@@ -1,0 +1,88 @@
+﻿@model Eadministration.Models.LabAssignment
+
+@{
+    ViewData["Title"] = "Delete Lab Assignment";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="card border-0 shadow-sm rounded-4 mx-auto" style="max-width: 500px;">
+        <div class="card-header text-white text-center fw-semibold py-3"
+             style="background: linear-gradient(120deg, #dc3545, #a71d2a); border-top-left-radius: 16px; border-top-right-radius: 16px;">
+            <h5 class="mb-0">🗑️ Delete Lab Assignment</h5>
+            <small class="opacity-75">Lab Administration System</small>
+        </div>
+
+        <div class="card-body bg-light px-4 py-3">
+            <form asp-action="Delete" method="post">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Lab</label>
+                    <input asp-for="Lab.LabName" class="form-control" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Assigned Date</label>
+                    <input asp-for="AssignedDate" class="form-control" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Day of Week</label>
+                    <input asp-for="DayOfWeek" class="form-control" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Start Time</label>
+                    <input asp-for="StartTime" class="form-control" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">End Time</label>
+                    <input asp-for="EndTime" class="form-control" readonly />
+                </div>
+
+                <button type="submit" class="btn btn-danger w-100 rounded-pill shadow-sm">
+                    <i class="bi bi-trash3 me-1"></i> Delete Assignment
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #f9e9e9, #fff5f5);
+        min-height: 100vh;
+    }
+
+    .card {
+        border-radius: 16px;
+        background-color: #fff;
+    }
+
+    .form-control[readonly] {
+        background-color: #f7f7f7;
+        color: #555;
+    }
+
+    .btn-danger {
+        background: linear-gradient(120deg, #dc3545, #a71d2a);
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+        .btn-danger:hover {
+            background: linear-gradient(120deg, #a71d2a, #7b121f);
+        }
+
+    .form-label {
+        font-size: 0.9rem;
+        margin-bottom: 0.3rem;
+    }
+</style>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

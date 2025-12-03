@@ -1,0 +1,701 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\technicalstaffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\technicalstaffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\equipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\equipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\assignlabscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\assignlabscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\hod\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\hod\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\equipment\\addequipment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\equipment\\addequipment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\softwarecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\softwarecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\techniqalstaff\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\techniqalstaff\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\techniqalstaff\\showcomplaint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\techniqalstaff\\showcomplaint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\compleen\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\compleen\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\compleen\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\compleen\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\compleen\\assignlabs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\compleen\\assignlabs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\assignlabs\\assignlabs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\assignlabs\\assignlabs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\equipment\\showequipment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\equipment\\showequipment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\hod\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\hod\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\lab\\addlab.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\lab\\addlab.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\hod\\showcomplaint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\hod\\showcomplaint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\equipment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\equipment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\labassignment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\labassignment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\showadmincomplain\\showadmins.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\showadmincomplain\\showadmins.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\showadmincomplain\\showrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\showadmincomplain\\showrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\labassignment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\labassignment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\labassignment\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\labassignment\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\equipment\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\equipment\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\lab\\showlab.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\lab\\showlab.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\lab\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\lab\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\views\\lab\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\views\\lab\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\labcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\labcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\controllers\\equipment\\userlabassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\controllers\\equipment\\userlabassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|d:\\mylabproject\\mylabproject\\testasad\\eadministration\\eadministration\\wwwroot\\template\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{434C574A-6637-4B7A-A2AB-C5E3433EA65F}|Eadministration\\Eadministration.csproj|solutionrelative:eadministration\\wwwroot\\template\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAUwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:04:58.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAwGEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:52:30.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Program.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Program.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Program.cs",
+              "RelativeToolTip": "Eadministration\\Program.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwEcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T09:39:07.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssignLabsController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\AssignLabsController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\AssignLabsController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\AssignLabsController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\AssignLabsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:25:14.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\DepartmentController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\DepartmentController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\DepartmentController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:25:01.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipmentController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\EquipmentController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\EquipmentController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\EquipmentController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\EquipmentController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAkwDUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:24:49.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TechnicalStaffController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\TechnicalStaffController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\TechnicalStaffController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\TechnicalStaffController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\TechnicalStaffController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T09:46:22.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "userController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\userController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\userController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\userController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\userController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:17:09.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Eadministration\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T18:04:43.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SoftwareController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\SoftwareController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\SoftwareController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\SoftwareController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\SoftwareController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:17:19.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Hod\\Index.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Hod\\Index.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Hod\\Index.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Hod\\Index.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:45:10.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddEquipment.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\AddEquipment.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Equipment\\AddEquipment.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\AddEquipment.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Equipment\\AddEquipment.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAUwDkAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:51:18.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Eadministration\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T18:13:54.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAAOYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:24:49.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Hod\\Create.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Hod\\Create.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Hod\\Create.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Hod\\Create.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:43:21.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ShowEquipment.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\ShowEquipment.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Equipment\\ShowEquipment.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\ShowEquipment.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Equipment\\ShowEquipment.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAowG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:56:21.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Lab\\Edit.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\Edit.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Lab\\Edit.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAUwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:42:41.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Lab\\Delete.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\Delete.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Lab\\Delete.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAUwHkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:46:51.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ShowRequest.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\ShowAdminComplain\\ShowRequest.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\ShowAdminComplain\\ShowRequest.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\ShowAdminComplain\\ShowRequest.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\ShowAdminComplain\\ShowRequest.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAUwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:34:34.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\TechniqalStaff\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\TechniqalStaff\\Edit.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\TechniqalStaff\\Edit.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\TechniqalStaff\\Edit.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAmwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T09:28:43.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShowComplaint.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\TechniqalStaff\\ShowComplaint.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\TechniqalStaff\\ShowComplaint.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\TechniqalStaff\\ShowComplaint.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\TechniqalStaff\\ShowComplaint.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAYwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T09:11:14.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Compleen\\Index.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Compleen\\Index.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Compleen\\Index.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Compleen\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:57:15.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AssignLabs.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Compleen\\AssignLabs.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Compleen\\AssignLabs.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Compleen\\AssignLabs.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Compleen\\AssignLabs.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:56:07.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Compleen\\Create.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Compleen\\Create.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Compleen\\Create.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Compleen\\Create.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:56:42.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddLab.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\AddLab.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Lab\\AddLab.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\AddLab.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Lab\\AddLab.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAUwGoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:35:53.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AssignLabs.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\AssignLabs\\AssignLabs.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\AssignLabs\\AssignLabs.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\AssignLabs\\AssignLabs.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\AssignLabs\\AssignLabs.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:28:17.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShowComplaint.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Hod\\ShowComplaint.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Hod\\ShowComplaint.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Hod\\ShowComplaint.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Hod\\ShowComplaint.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAUwGQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:44:33.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ShowAdmins.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\ShowAdminComplain\\ShowAdmins.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\ShowAdminComplain\\ShowAdmins.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\ShowAdminComplain\\ShowAdmins.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\ShowAdminComplain\\ShowAdmins.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAUwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:35:22.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Equipment\\Delete.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\Delete.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Equipment\\Delete.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAUwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:38:44.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ShowLab.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\ShowLab.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Lab\\ShowLab.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Lab\\ShowLab.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Lab\\ShowLab.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAUwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:38:30.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\LabAssignment\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\LabAssignment\\Delete.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\LabAssignment\\Delete.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\LabAssignment\\Delete.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAUwFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:37:58.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\Equipment\\Edit.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\Equipment\\Edit.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\Equipment\\Edit.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAUwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:08:43.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\LabAssignment\\Index.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\LabAssignment\\Index.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\LabAssignment\\Index.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\LabAssignment\\Index.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAUwH4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:11:24.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\LabAssignment\\Create.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Views\\LabAssignment\\Create.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Views\\LabAssignment\\Create.cshtml",
+              "RelativeToolTip": "Eadministration\\Views\\LabAssignment\\Create.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAUwHIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:09:42.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Eadministration\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Eadministration\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-23T07:43:58.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\appsettings.json",
+              "RelativeDocumentMoniker": "Eadministration\\appsettings.json",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\appsettings.json",
+              "RelativeToolTip": "Eadministration\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T07:43:51.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LabController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\LabController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\LabController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\LabController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\LabController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:24:37.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Eadministration\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Eadministration\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T06:38:31.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "Eadministration\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:46:46.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserLabAssignmentController.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\UserLabAssignmentController.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Controllers\\Equipment\\UserLabAssignmentController.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Controllers\\Equipment\\UserLabAssignmentController.cs",
+              "RelativeToolTip": "Eadministration\\Controllers\\Equipment\\UserLabAssignmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:23:54.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "Eadministration\\Models\\Equipment.cs",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\Models\\Equipment.cs",
+              "RelativeToolTip": "Eadministration\\Models\\Equipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T14:47:26.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\wwwroot\\template\\css\\style.css",
+              "RelativeDocumentMoniker": "Eadministration\\wwwroot\\template\\css\\style.css",
+              "ToolTip": "D:\\mylabproject\\mylabproject\\TestAsad\\Eadministration\\Eadministration\\wwwroot\\template\\css\\style.css",
+              "RelativeToolTip": "Eadministration\\wwwroot\\template\\css\\style.css",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAAABYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-16T07:13:43.783Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

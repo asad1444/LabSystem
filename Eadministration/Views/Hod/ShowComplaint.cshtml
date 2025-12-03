@@ -1,0 +1,114 @@
+﻿@model IEnumerable<Eadministration.Models.Compleen>
+
+@{
+    ViewData["Title"] = "Show Complaint";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-header text-white text-center fw-semibold py-3"
+             style="background: linear-gradient(120deg, #dc3545, #a71d2a); border-top-left-radius: 16px; border-top-right-radius: 16px;">
+            <h5 class="mb-0">🛠️ Complaints List</h5>
+            <small class="opacity-75">Lab Administration System</small>
+        </div>
+
+        <div class="card-body bg-light px-4 py-3">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="fw-semibold text-secondary mb-0">All Complaints</h6>
+                <a asp-action="Create" class="btn btn-danger btn-sm rounded-pill px-3 shadow-sm">
+                    <i class="bi bi-plus-circle me-1"></i> Add Complaint
+                </a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle bg-white rounded-3 shadow-sm mb-0 text-center">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Equipment</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Created At</th>
+                            <th>Resolved At</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="6" class="text-center py-4 text-muted">
+                                    <i class="bi bi-exclamation-circle me-2"></i>No complaints found.
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.Equipment?.EquipmentName</td>
+                                    <td>@item.Description</td>
+                                    <td>@item.Status</td>
+                                    <td>@item.CreatedAt.ToString("dd-MMM-yyyy")</td>
+                                    <td>@item.ResolvedAt?.ToString("dd-MMM-yyyy")</td>
+                                    <td>
+                                        <div class="d-flex justify-content-center gap-2">
+                                            <a asp-action="Edit" asp-route-id="@item.ComplaintId" class="text-primary fs-5">
+                                                <i class="bi bi-pencil-square"></i>
+                                            </a>
+                                            <a asp-action="Delete" asp-route-id="@item.ComplaintId" class="text-danger fs-5">
+                                                <i class="bi bi-trash3"></i>
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #fdf2f2, #fff5f5);
+        min-height: 100vh;
+    }
+
+    .card {
+        border-radius: 16px;
+        background-color: #fff;
+    }
+
+    .table {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #fef2f2;
+        transition: 0.2s;
+    }
+
+    .btn-primary {
+        background: linear-gradient(120deg, #007bff, #0056b3);
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+        background: linear-gradient(120deg, #0056b3, #003f88);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0, 86, 179, 0.25);
+    }
+
+    a.text-primary:hover, a.text-danger:hover {
+        text-decoration: none;
+        transform: scale(1.1);
+        transition: all 0.2s ease;
+    }
+</style>

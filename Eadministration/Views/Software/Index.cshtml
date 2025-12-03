@@ -1,0 +1,58 @@
+﻿@model IEnumerable<Eadministration.Models.Software>
+
+@{
+    ViewData["Title"] = "Software List";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+   
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover shadow-sm bg-white">
+            <thead class="thead-dark">
+                <tr class="bg-dark text-white text-center">
+                    <th>@Html.DisplayNameFor(model => model.SoftwareName)</th>
+                    <th>@Html.DisplayNameFor(model => model.Lab)</th>
+                    <th>@Html.DisplayNameFor(model => model.InstallationDate)</th>
+                    <th>@Html.DisplayNameFor(model => model.ExpiryDate)</th>
+                    <th>Download</th>
+                    <th>Guide</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.SoftwareName)</td>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.Lab.LabName)</td>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.InstallationDate)</td>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.ExpiryDate)</td>
+                        <td class="align-middle text-center">
+                            <a href="@item.DownloadLink" target="_blank" class="btn btn-success btn-sm">Download</a>
+                        </td>
+                        <td class="align-middle text-center">
+                            <a href="@item.GuideLink" target="_blank" class="btn btn-info btn-sm">Guide</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+    .table thead th {
+        background-color: #343a40;
+        color: white;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f8f9fa;
+    }
+
+    .btn {
+        padding: 5px 10px;
+        border-radius: 5px;
+    }
+</style>

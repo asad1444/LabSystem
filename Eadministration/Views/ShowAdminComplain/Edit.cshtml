@@ -1,0 +1,119 @@
+﻿@model Eadministration.Models.Compleen
+
+@{
+    ViewData["Title"] = "Edit Complaint";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="ftco-section">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="login-wrap p-4 p-md-5" style="background-color: #f2f2f2;">
+                    <h3 class="text-center mb-4">Edit Complaint</h3>
+                    <form asp-action="Edit" method="post" class="login-form">
+                        @if (TempData["errormessage"] != null)
+                        {
+                            <div id="errorAlert" class="alert alert-danger alert-dismissible fade show" role="alert">
+                                <strong>Error: </strong> @TempData["errormessage"]
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                            </div>
+                        }
+
+                        <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+                        <input type="hidden" asp-for="ComplaintId" />
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <label class="control-label">Equipment Name</label>
+                            <input type="text" class="form-control" value="@Model.Equipment.EquipmentName" readonly />
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <input asp-for="Description" class="form-control" placeholder="Enter description" />
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <select asp-for="Status" class="form-control" asp-items="ViewBag.StatusList">
+                                <option value="">-- Select Status --</option>
+                            </select>
+                            <span asp-validation-for="Status" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <input asp-for="CreatedAt" class="form-control" />
+                            <span asp-validation-for="CreatedAt" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <input asp-for="ResolvedAt" class="form-control" type="datetime-local" />
+                            <span asp-validation-for="ResolvedAt" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <select asp-for="AssignedTo" class="form-control" asp-items="ViewBag.Users">
+                                <option value="">-- Select a User --</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <input asp-for="AssignedAt" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")" readonly />
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary submit p-2 px-3" style="width: 100%;">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f8f9fa;
+        margin: 0;
+        padding: 0;
+    }
+
+    .ftco-section {
+        padding: 4em 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    .login-wrap {
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 2rem;
+    }
+
+    .login-form .form-control {
+        height: 50px;
+        background: #f7f7f7;
+        border: 1px solid #ddd;
+        padding: 0 20px;
+        font-size: 0.9rem;
+        border-radius: 10px;
+    }
+
+    .login-form .btn-primary {
+        background: #007bff;
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+        .login-form .btn-primary:hover {
+            background: #0056b3;
+        }
+</style>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

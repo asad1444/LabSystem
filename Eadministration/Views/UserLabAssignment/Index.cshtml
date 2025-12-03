@@ -1,0 +1,56 @@
+﻿@model IEnumerable<Eadministration.Models.LabAssignment>
+
+@{
+    ViewData["Title"] = "Lab Assignments";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+   
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover shadow-sm bg-white">
+            <thead class="thead-dark">
+                <tr class="bg-dark text-white text-center">
+                    <th>@Html.DisplayNameFor(model => model.Lab)</th>
+                    <th>@Html.DisplayNameFor(model => model.AssignedDate)</th>
+                    <th>@Html.DisplayNameFor(model => model.DayOfWeek)</th>
+                    <th>@Html.DisplayNameFor(model => model.StartTime)</th>
+                    <th>@Html.DisplayNameFor(model => model.EndTime)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.Lab.LabName)</td>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.AssignedDate)</td>
+                        <td class="align-middle text-center">@Html.DisplayFor(modelItem => item.DayOfWeek)</td>
+                        <td class="align-middle text-center">@(item.StartTime.ToString("hh:mm tt"))</td>
+                        <td class="align-middle text-center">@(item.EndTime.ToString("hh:mm tt"))</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f8f9fa;
+    }
+
+    .table {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+        .table th, .table td {
+            vertical-align: middle;
+        }
+
+    .btn-success {
+        border-radius: 5px;
+    }
+</style>

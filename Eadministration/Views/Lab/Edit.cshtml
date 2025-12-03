@@ -1,0 +1,117 @@
+﻿@model Eadministration.Models.Lab
+
+@{
+    ViewData["Title"] = "Edit Lab | Lab Administration System";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="lab-form-section">
+    <div class="container">
+        <div class="row justify-content-center align-items-center min-vh-100">
+            <div class="col-md-6 col-lg-5">
+                <div class="card border-0 shadow rounded-4 overflow-hidden">
+                    <!-- Header -->
+                    <div class="card-header text-white text-center py-3 fw-semibold"
+                         style="background: linear-gradient(120deg, #0069d9, #004aad);">
+                        <h5 class="mb-0">✏️ Edit Lab</h5>
+                        <small class="opacity-75">Update Lab Details</small>
+                    </div>
+
+                    <!-- Form Body -->
+                    <div class="card-body bg-light p-4">
+                        <form asp-action="Edit" method="post">
+                            <div asp-validation-summary="ModelOnly" class="text-danger mb-3" role="alert"></div>
+                            <input type="hidden" asp-for="LabId" />
+
+                            <div class="mb-3">
+                                <label asp-for="LabName" class="form-label fw-semibold text-secondary">Lab Name</label>
+                                <input asp-for="LabName" class="form-control form-control-lg rounded-3 shadow-sm-sm"
+                                       placeholder="Enter lab name" />
+                                <span asp-validation-for="LabName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Location" class="form-label fw-semibold text-secondary">Location</label>
+                                <input asp-for="Location" class="form-control form-control-lg rounded-3 shadow-sm-sm"
+                                       placeholder="Enter lab location" />
+                                <span asp-validation-for="Location" class="text-danger small"></span>
+                            </div>
+
+                            <div class="d-grid mt-4">
+                                <button type="submit" class="btn btn-primary rounded-pill py-2 fw-semibold shadow-sm">
+                                    <i class="bi bi-save me-2"></i>Save Changes
+                                </button>
+                            </div>
+                        </form>
+
+                        <div class="text-center mt-3">
+                            <a asp-action="Index" class="text-decoration-none text-muted small fw-semibold hover-underline">
+                                <i class="bi bi-arrow-left-circle me-1"></i>Back to List
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #e9f2ff, #f9fbff);
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .lab-form-section {
+        padding: 40px 0;
+    }
+
+    .card {
+        border-radius: 16px;
+        backdrop-filter: blur(6px);
+        background-color: rgba(255, 255, 255, 0.95);
+        animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .form-control {
+        height: 48px;
+        border: 1px solid #d0d7de;
+        border-radius: 8px;
+        background-color: #fff;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus {
+            border-color: #0069d9;
+            box-shadow: 0 0 6px rgba(0, 105, 217, 0.2);
+        }
+
+    .btn-primary {
+        background: linear-gradient(120deg, #007bff, #0056b3);
+        border: none;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+        .btn-primary:hover {
+            background: linear-gradient(120deg, #0069d9, #004aad);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0, 123, 255, 0.3);
+        }
+
+    .hover-underline:hover {
+        text-decoration: underline;
+    }
+
+   
+    
+</style>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

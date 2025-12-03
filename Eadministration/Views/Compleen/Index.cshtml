@@ -1,0 +1,89 @@
+﻿@model IEnumerable<Eadministration.Models.Compleen>
+
+@{
+    ViewData["Title"] = "Complaint List | Lab Administration System";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-header text-white text-center fw-semibold py-3"
+             style="background: linear-gradient(120deg, #0069d9, #004aad); border-top-left-radius: 16px; border-top-right-radius: 16px;">
+            <h5 class="mb-0">📝 Complaint List</h5>
+            <small class="opacity-75">Lab Administration System</small>
+        </div>
+
+        <div class="card-body bg-light px-4 py-3">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle bg-white rounded-3 shadow-sm mb-0 text-center">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Equipment Name</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Created At</th>
+                            <th>Resolved At</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="5" class="text-center py-4 text-muted">
+                                    <i class="bi bi-exclamation-circle me-2"></i>No complaints found.
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.Equipment?.EquipmentName</td>
+                                    <td>@item.Description</td>
+                                    <td>@item.Status</td>
+                                    <td>@item.CreatedAt.ToString("dd-MMM-yyyy")</td>
+                                    <td>@item.ResolvedAt?.ToString("dd-MMM-yyyy")</td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #e9f2ff, #f9fbff);
+        min-height: 100vh;
+    }
+
+    .card {
+        border-radius: 16px;
+        background-color: #fff;
+    }
+
+    table {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+        table thead th {
+            background: linear-gradient(120deg, #007bff, #0056b3);
+            color: #fff;
+            border: none;
+        }
+
+        table tbody tr:hover {
+            background-color: #f4f8ff;
+            transition: 0.2s;
+        }
+
+        table td {
+            font-size: 0.9rem;
+            vertical-align: middle !important;
+        }
+</style>

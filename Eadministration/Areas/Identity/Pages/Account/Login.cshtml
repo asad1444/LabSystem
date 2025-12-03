@@ -1,0 +1,136 @@
+﻿@page
+@model LoginModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Login | Lab Administration System";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <section class="login-section">
+        <div class="card login-card shadow border-0">
+            <div class="card-header text-center py-3 border-0 text-white fw-semibold">
+                <h5 class="mb-0">🔬 Lab Administration System</h5>
+                <small class="opacity-75">Staff Login Portal</small>
+            </div>
+            <div class="card-body p-4">
+                <form method="post" id="account">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3" role="alert"></div>
+
+                    <div class="mb-3 position-relative">
+                        <i class="bi bi-envelope-fill position-absolute icon"></i>
+                        <input asp-for="Input.Email" class="form-control ps-5" placeholder="Email" autocomplete="username" />
+                        <span asp-validation-for="Input.Email" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3 position-relative">
+                        <i class="bi bi-lock-fill position-absolute icon"></i>
+                        <input asp-for="Input.Password" type="password" class="form-control ps-5" placeholder="Password" autocomplete="current-password" />
+                        <span asp-validation-for="Input.Password" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" asp-for="Input.RememberMe" />
+                        <label asp-for="Input.RememberMe" class="form-check-label small">
+                            @Html.DisplayNameFor(m => m.Input.RememberMe)
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">
+                        <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                    </button>
+
+                    <div class="text-center mt-3">
+                        <a asp-page="./ForgotPassword" class="text-muted small text-decoration-none">Forgot Password?</a>
+                        <span class="mx-2 text-muted">|</span>
+                        <a asp-page="./Register" asp-route-returnUrl="@Model.ReturnUrl" class="text-primary small fw-semibold text-decoration-none">Register</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e9f2ff, #f9fbff);
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* ✅ Center the form perfectly */
+        .login-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 16px;
+            backdrop-filter: blur(6px);
+            background-color: rgba(255, 255, 255, 0.9);
+            animation: fadeIn 0.6s ease-in-out;
+        }
+
+        /* ✅ Rounded top header with gradient */
+        .card-header {
+            background: linear-gradient(120deg, #0069d9, #004aad);
+            border-top-left-radius: 16px;
+            border-top-right-radius: 16px;
+        }
+
+        .form-control {
+            height: 45px;
+            border: 1px solid #d0d7de;
+            border-radius: 8px;
+            background-color: #fff;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+            .form-control:focus {
+                border-color: #0069d9;
+                box-shadow: 0 0 6px rgba(0, 105, 217, 0.2);
+            }
+
+        .icon {
+            left: 13px;
+            top: 11px;
+            color: #0069d9;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(120deg, #007bff, #0056b3);
+            border: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+            .btn-primary:hover {
+                background: linear-gradient(120deg, #0069d9, #004aad);
+                transform: translateY(-2px);
+                box-shadow: 0 6px 10px rgba(0, 123, 255, 0.3);
+            }
+
+       
+    </style>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

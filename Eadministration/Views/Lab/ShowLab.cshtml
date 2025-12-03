@@ -1,0 +1,114 @@
+﻿@model IEnumerable<Eadministration.Models.Lab>
+
+@{
+    ViewData["Title"] = "Show Labs | Lab Administration System";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-header text-white text-center fw-semibold py-3"
+             style="background: linear-gradient(120deg, #0069d9, #004aad); border-top-left-radius: 16px; border-top-right-radius: 16px;">
+            <h5 class="mb-0">🔬 Lab List</h5>
+            <small class="opacity-75">Lab Administration System</small>
+        </div>
+
+        <div class="card-body bg-light px-4 py-3">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="fw-semibold text-secondary mb-0">All Registered Labs</h6>
+                <a asp-action="AddLab" class="btn btn-primary btn-sm rounded-pill px-3 shadow-sm">
+                    <i class="bi bi-plus-circle me-1"></i> Add New Lab
+                </a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle bg-white rounded-3 shadow-sm mb-0">
+                    <thead class="table-light text-center">
+                        <tr>
+                            <th>@Html.DisplayNameFor(model => model.LabName)</th>
+                            <th>@Html.DisplayNameFor(model => model.Location)</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="3" class="text-center py-4 text-muted">
+                                    <i class="bi bi-exclamation-circle me-2"></i>No labs found.
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            @foreach (var item in Model)
+                            {
+                                <tr class="text-center">
+                                    <td>@Html.DisplayFor(modelItem => item.LabName)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.Location)</td>
+                                    <td>
+                                        <div class="d-flex justify-content-center gap-2">
+                                            <a asp-action="Edit" asp-route-id="@item.LabId"
+                                               class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                                                <i class="bi bi-pencil-square me-1"></i>Edit
+                                            </a>
+                                            <a asp-action="Delete" asp-route-id="@item.LabId"
+                                               class="btn btn-outline-danger btn-sm rounded-pill px-3">
+                                                <i class="bi bi-trash3 me-1"></i>Delete
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #e9f2ff, #f9fbff);
+        min-height: 100vh;
+    }
+
+    .card {
+        border-radius: 16px;
+        background-color: #fff;
+    }
+
+    .table {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f4f8ff;
+        transition: 0.2s;
+    }
+
+    .btn-outline-primary {
+        color: #0069d9;
+        border: 1px solid #0069d9;
+    }
+
+        .btn-outline-primary:hover {
+            background: linear-gradient(120deg, #007bff, #0056b3);
+            color: #fff;
+            border: none;
+        }
+
+    .btn-outline-danger {
+        color: #dc3545;
+        border: 1px solid #dc3545;
+    }
+
+        .btn-outline-danger:hover {
+            background: linear-gradient(120deg, #ff4d4d, #c82333);
+            color: #fff;
+            border: none;
+        }
+</style>

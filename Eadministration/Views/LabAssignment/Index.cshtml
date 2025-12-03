@@ -1,0 +1,127 @@
+﻿@model IEnumerable<Eadministration.Models.LabAssignment>
+
+@{
+    ViewData["Title"] = "Lab Assignments | Lab Administration System";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="card border-0 shadow-sm rounded-4">
+        <!-- Header -->
+        <div class="card-header text-white text-center fw-semibold py-3"
+             style="background: linear-gradient(120deg, #0069d9, #004aad); border-top-left-radius: 16px; border-top-right-radius: 16px;">
+            <h5 class="mb-0">📋 Lab Assignments</h5>
+            <small class="opacity-75">Lab Administration System</small>
+        </div>
+
+        <!-- Body -->
+        <div class="card-body bg-light px-4 py-3">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="fw-semibold text-secondary mb-0">All Assignments</h6>
+                <a asp-action="Create" class="btn btn-primary btn-sm rounded-pill px-3 shadow-sm">
+                    <i class="bi bi-plus-circle me-1"></i> Add Assignment
+                </a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle bg-white rounded-3 shadow-sm mb-0 text-center">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Lab</th>
+                            <th>Assigned Date</th>
+                            <th>Day of Week</th>
+                            <th>Start Time</th>
+                            <th>End Time</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="6" class="text-center py-4 text-muted">
+                                    <i class="bi bi-exclamation-circle me-2"></i>No assignments found.
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.Lab?.LabName</td>
+                                    <td>@item.AssignedDate.ToString("dd-MMM-yyyy")</td>
+                                    <td>@item.DayOfWeek</td>
+                                    <td>@item.StartTime.ToString("hh:mm tt")</td>
+                                    <td>@item.EndTime.ToString("hh:mm tt")</td>
+                                    <td>
+                                        <div class="d-flex justify-content-center gap-2">
+                                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary rounded-pill px-3">
+                                                <i class="bi bi-pencil-square"></i>
+                                            </a>
+                                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger rounded-pill px-3">
+                                                <i class="bi bi-trash3"></i>
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #e9f2ff, #f9fbff);
+        min-height: 100vh;
+    }
+
+    .card {
+        border-radius: 16px;
+        background-color: #fff;
+    }
+
+    .table {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f4f8ff;
+        transition: 0.2s;
+    }
+
+    .btn-outline-primary, .btn-outline-danger {
+        border-width: 1px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-outline-primary:hover {
+            background-color: #007bff;
+            color: white;
+            border: none;
+        }
+
+        .btn-outline-danger:hover {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+        }
+
+    .btn-primary {
+        background: linear-gradient(120deg, #007bff, #0056b3);
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+        .btn-primary:hover {
+            background: linear-gradient(120deg, #0056b3, #003f88);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(0, 86, 179, 0.25);
+        }
+</style>
